@@ -1,1 +1,47 @@
-/** Write your CSS in here **/
+body {
+  background-color: white;
+  font-family: Arial, sans-serif;
+  max-width: 700px;
+  margin: 100px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px #0002;
+}
+
+html {
+  background-color: #f5a623;
+}
+
+#greeting {
+  text-align: center;
+  color: #e69500;
+}
+
+#quote {
+  font-size: 24px;
+  font-style: italic;
+  line-height: 1.5;
+  color: #333;
+}
+
+#author {
+  font-size: 20px;
+  text-align: right;
+  color: #777;
+}
+
+#new-quote {
+  display: block;
+  margin-left: auto;
+  padding: 10px 18px;
+  background-color: #f5a623;
+  color: white;
+  font-size: 16px;
+  border: 2px solid rgb(231, 152, 7);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#new-quote:hover {
+  background-color: #d58b02;
+}
