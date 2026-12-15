@@ -2,6 +2,7 @@ const images = [
   "./assets/cute-cat-a.png",
   "./assets/cute-cat-b.jpg",
   "./assets/cute-cat-c.jpg",
+  "./assets/cute-cat-d.jpg",
 ];
 
 let index = 0;
@@ -14,16 +15,16 @@ const autoBackwardButton = document.getElementById("auto-backward-btn");
 const stopButton = document.getElementById("stop-btn");
 const image = document.getElementById("carousel-img");
 
-forwardButton.addEventListener("click", forward);
+forwardButton.addEventListener("click", showNext);
 
-backwardButton.addEventListener("click", back);
+backwardButton.addEventListener("click", showPrevious);
 
 autoForwardButton.addEventListener("click", () => {
-  startSlide(forward);
+  startSlide(showNext);
 });
 
 autoBackwardButton.addEventListener("click", () => {
-  startSlide(back);
+  startSlide(showPrevious);
 });
 
 stopButton.addEventListener("click", stop);
