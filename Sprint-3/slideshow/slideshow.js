@@ -38,12 +38,12 @@ function stop() {
   timer = null;
 }
 
-function forward() {
+function showNext() {
   index = (index + 1) % images.length;
   renderImage();
 }
 
-function back() {
+function showPrevious() {
   index = (index - 1 + images.length) % images.length;
   renderImage();
 }
